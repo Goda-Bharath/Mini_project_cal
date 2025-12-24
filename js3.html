@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .zepto-app{
+        box-shadow: 10px  10px 10px 10px #d8d4d4;
+        width: 10rem;
+        height: 6rem;
+        border-radius: 20px;
+        
+    }
+    .slide{
+
+        border-left: 2px solid rgb(255, 0, 208);
+        cursor: pointer;
+       border-right:src-url("https://cdn.zeptonow.com/production/tr:w-90,ar-160-161,pr-true,f-auto,q-80/cms/sub_category/63d60637-1717-4eb3-9df3-a9bfb6f05d49.png");
+    } 
+    .zip{
+        display: flex;
+        align-items: center;
+        gap: 11px;
+    }
+</style>
+
+<body>
+    <div>
+        <div class="zepto-app">
+           <div class="zip">
+            <img onclick="funcnality('All')" src="https://cdn.zeptonow.com/production/tr:w-90,ar-120-120,pr-true,f-auto,q-80/cms/sub_category/102e9688-c220-4a0e-bc35-0f0b16de6ad1.png" id="order-1"/>
+            <h2>All</h2>
+           </div>
+        </div>
+
+        <div class="zepto-app">
+            <h2>Fresh vegtables</h2>
+           <img onclick="funcnality('Fresh vegtables')" src="https://cdn.zeptonow.com/production/tr:w-90,ar-160-161,pr-true,f-auto,q-80/cms/sub_category/694c07e0-542b-49db-a596-b1f4f4935342.png" id="order-2"/>
+        </div>
+
+        <div class="zepto-app">
+            <h2>Fresh fruits</h2>
+            <img onclick="funcnality('Fresh fruits')" src="https://cdn.zeptonow.com/production/tr:w-90,ar-160-161,pr-true,f-auto,q-80/cms/sub_category/7e51d0f6-ee57-42f3-98f9-945033ad3e5f.png" id="order-3"/>
+        </div>
+
+        <div class="zepto-app">
+            <h2>Grapes</h2>
+            <img onclick="funcnality('Grapes')" src="https://cdn.zeptonow.com/production/tr:w-90,ar-140-140,pr-true,f-auto,q-80/cms/sub_category/7cc63da3-7d7e-4443-bfdc-c4f21e6df5e7.png " id="order-4"/>
+        </div>
+
+        <div class="zepto-app">
+            <h2>leafies</h2>
+            <img onclick="funcnality('leafies')" src="https://cdn.zeptonow.com/production/tr:w-90,ar-160-161,pr-true,f-auto,q-80/cms/sub_category/63d60637-1717-4eb3-9df3-a9bfb6f05d49.png" id="order-5"/>
+        </div>
+
+    </div>
+    <script>
+        function funcnality(clickevent) {
+            //reset
+            document.getElementById("order-1").classList.remove("slide");
+            document.getElementById("order-2").classList.remove("slide");
+            document.getElementById("order-3").classList.remove("slide");
+            document.getElementById("order-4").classList.remove("slide");
+            document.getElementById("order-5").classList.remove("slide");
+
+
+            if(clickevent === "All"){
+                document.getElementById("order-1").classList.add("slide");
+            } else if(clickevent === "Fresh vegtables"){
+                document.getElementById("order-2").classList.add("slide");
+            } else if(clickevent === "Fresh fruits"){
+                document.getElementById("order-3").classList.add("slide");
+            }  else if(clickevent === "Grapes"){
+                document.getElementById("order-4").classList.add("slide");
+            } else if(clickevent === "leafies"){
+                document.getElementById("order-5").classList.add("slide");
+            }
+        }
+    </script>
+</body>
+</html>
+
+
+
+
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .Men{
+        border-left: 3px solid blue;
+        cursor: pointer;
+    }
+</style>
+
+<body>
+    <div>
+        <h2 id="q" onclick="keppgoing('Storys')">Storys</h2>
+        <h1 id="w" onclick="keppgoing('Keepheardworking')">Keepheardworking</h1>
+    </div>
+
+    <script>
+        function keppgoing(dosomting) {
+            //reset
+            document.getElementById("q").classList.remove("Men");
+            document.getElementById("w").classList.remove("Men");
+
+            if(dosomting === "Storys"){
+                document.getElementById("q").classList.add("Men");
+            } else if(dosomting === "Keepheardworking"){
+                document.getElementById("w").classList.add("Men");
+
+            }
+        }
+    </script>
+</body>
+</html> -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div>
+
+    </div>
+
+    <script>
+        var operters = {
+            Name:"Bharath",
+            Email:"godabharath@123",
+        }
+
+        var view = "Bharath"
+        var see = "godabharath@123"
+
+        var total = view === operters.Name && see === operters.Email;
+        console.log(total);
+    </script>
+</body>
+</html>
+

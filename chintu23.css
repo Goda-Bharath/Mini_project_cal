@@ -1,0 +1,35 @@
+i{
+    color: aqua;
+    font-size: 40px;
+}
+h1{
+    color: chartreuse;
+}
+
+h3{
+    color: maroon;
+
+}
+
+hr{
+    color: rgb(255, 0, 0);
+}
+
+
+i{
+    font-size: 20px;
+    border-radius: 30%;
+    color: black;
+}
+#zip{
+    border: solid rgb(101, 9, 109);
+    padding: 20px 20px 20px 20px;
+    margin: 40px;
+    text-align: center;
+    
+}
+button:hover{
+   color: aqua; 
+   background-color: black;
+   background-color: rgb(231, 112, 37);
+}

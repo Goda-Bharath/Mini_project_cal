@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Myproject.css" />
+    <title>News page</title>
+</head>
+
+<body>
+    <div>
+        <h3 id="ww">Meme's Genaretor</h3>
+        <h2 id="Newss"></h2>
+         <img id="NewssImage" src="" alt="News Image"/>
+
+       <div>
+           <script>
+            let img = document.querySelector("#NewssImage")
+           async function worldnews() {
+            let response = await fetch ("https://meme-api.com/gimme");
+            console.log(response);
+            let json = await response.json();
+            console.log(json);
+            let api = json.url;
+            console.log(api);
+            img.src = api;
+           }
+           worldnews();
+
+           setInterval(worldnews,6000);
+        </script>
+       </div>
+       <button class="gen">Update</button>
+
+    </div>
+</body>
+
+</html>

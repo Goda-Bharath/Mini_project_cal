@@ -1,0 +1,176 @@
+
+#q{
+    position: absolute;
+    top: -1rem;
+    right: 90rem;
+    color: white;
+}
+i{
+    color: antiquewhite;
+}
+
+ul{
+    display: flex;
+}
+li{
+    list-style-type: none;
+}
+#a{
+    position: absolute;
+    top: 10px;
+    right: 28rem;
+    color: rgb(232, 244, 255);
+}
+#s{
+    position: absolute;
+    top: 10px;
+    right: 23rem;
+    color: white;
+}
+#d{
+    position: absolute;
+    top: 10px;
+    right:19rem ;
+    color: white;
+}
+#f{
+    position: absolute;
+    top: 10px;
+    right:16rem ;
+    color: white;
+}
+#g{
+    position: absolute;
+    top: 10px;
+    right: 12rem;
+    color: white;
+}
+#h{
+    position: absolute;
+    top: 10px;
+    right: 8rem;
+    width: 50px;
+    color: rgb(0, 0, 0);
+}
+#h:hover{
+    background-color: rgb(255, 162, 0);
+    color: black;
+    border-radius: 5px;
+    border: 2px solid palevioletred;
+    cursor: pointer;
+}
+#j{
+    position: absolute;
+    top: 10px;
+    right: 3rem;
+    width: 59px;
+    color: rgb(0, 0, 0)
+    ;
+}
+
+#j:hover{
+    background-color: rgb(255, 205, 5);
+    color: red;
+    border-radius: 6px;
+    border: 3px solid rgb(1, 255, 247);
+    transform: scale(1.2);
+    cursor: pointer;
+}
+#big{
+    background-color: #b822e6;
+    
+}
+
+h1{
+    font-family: Arial, Helvetica, sans-serif;
+    position: absolute;
+    right: 48rem;
+    top: 7rem;
+    color: white;
+}
+p{
+    font-family: Arial, Helvetica, sans-serif;
+    position: absolute;
+    right: 40rem;
+    top: 10rem;
+    color: white;
+    width: 31rem;
+
+}
+#z:hover{
+    border-radius: 6px;
+    cursor: pointer;
+    background-color: orangered;
+    color: black;
+    height: 2rem;
+    border: 2px solid rgb(255, 242, 0);
+}
+#z{
+    position: absolute;
+    right: 65rem;
+    top: 14rem;
+
+}
+
+#background{
+    width: 22rem;
+    position: absolute;
+    top: 40px;
+    right: 9px;
+    background-image: url("https://preview.colorlib.com/theme/courses/assets/img/hero/h1_hero.png");
+    width: 115rem;
+    height: 47rem;
+}
+
+#c{
+    border: 2px solid rgb(255, 255, 255);
+    position: absolute;
+    right: 68rem;
+    top: 46rem;
+    width: 21rem;
+    box-shadow: 5px 5px 5px 19px #fff1f1;
+}
+#p{
+    position: absolute;
+    right: -10rem;
+    top: 3rem;
+    color: black;
+}
+
+#b{
+    border: 2px solid rgb(255, 255, 255);
+    position: absolute;
+    right: 36rem;
+    top: 46rem;
+    width: 21rem;
+    box-shadow: 5px 5px 5px 19px #fff1f1;
+}
+
+#o{
+    position: absolute;
+    right: -10rem;
+    top: 3rem;
+    color: black;
+}
+
+#v{
+    border: 2px solid rgb(255, 255, 255);
+    position: absolute;
+    right: 6rem;
+    top: 46rem;
+    width: 21rem;
+    box-shadow: 5px 5px 5px 19px #fff1f1;
+}
+
+#i{
+    position: absolute;
+    right: -10rem;
+    top: 3rem;
+    color: black;
+}
+
+.deloveper{
+    border-left: 6px solid rgb(0, 0, 0);
+    height: 30px;
+    cursor: pointer;
+}

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<style>
+    th{
+        border: 2px solid black;
+        background-color: blue;
+        color: white;
+    }
+    th,td{
+        border: 2px solid rgb(9, 7, 7);
+       padding: 12px;
+    }
+    i{
+        color: red;
+    }
+
+
+</style>
+<body>
+    <table>
+        <thead>
+            <tr>
+                <th>Id</th>
+                <th>topic</th>
+                <th>meetingId</th>
+                <th>username</th>
+                <th>userEmail</th>
+                <th>creationTime</th>
+                <th>startTime</th>
+                <th>endTime</th>
+                <th>durationMinutes</th>
+                <th>participantMinutes</th>
+                <th>Edit</th>
+                <th>Deleted</th>
+            </tr>
+        </thead>
+        <tbody id="be-loyel">
+            <tr>
+                <td>
+
+                </td>
+            </tr>
+        </tbody>
+    </table>
+
+    <script>
+        async function meetingDetails(){
+            try{
+
+     var zoomhistory = [
+            {
+                id: 1,
+                topic: "Project Discussion",
+                meetingId: "M12345",
+                userName: "Emily Davis",
+                userEmail: "emilyd@example.com",
+                creationTime: "2024-03-20 10:00",
+                startTime: "2024-03-20 10:30",
+                endTime: "2024-03-20 11:00",
+                durationMinutes: 30,
+                participantMinutes: 120
+            },
+            {
+                id: 2,
+                topic: "Team Standup",
+                meetingId: "M54321",
+                userName: "Michael Brown",
+                userEmail: "michaelb@example.com",
+                creationTime: "2024-03-21 09:00",
+                startTime: "2024-03-21 09:15",
+                endTime: "2024-03-21 09:45",
+                durationMinutes: 30,
+                participantMinutes: 150
+            },
+            {
+                id: 3,
+                topic: "Client Call",
+                meetingId: "M67890",
+                userName: "Sarah Wilson",
+                userEmail: "sarahw@example.com",
+                creationTime: "2024-03-22 14:00",
+                startTime: "2024-03-22 14:15",
+                endTime: "2024-03-22 15:00",
+                durationMinutes: 45,
+                participantMinutes: 200
+            },
+            {
+                id:4,
+                topic:"python",
+                meetingId:"143 432",
+                userName:"Bharath",
+                userEmail:"godabharath2004@gmail.com",
+                creationTime:"340-450-7654",
+                startTime:"2025-345-1234",
+                endTime:"2025-234-1980",
+                durationMinutes:23,
+                participantMinutes:120,
+            },
+            {
+                id:5,
+                topic:"Java",
+                meetingId:"213-091",
+                userName:"chintu",
+                userEmail:"godachintu@1234",
+                creationTime:"123-097-133",
+                startTime:"091-231-123",
+                endTime:"1234-098-321",
+                durationMinutes:98,
+                participantMinutes:190,
+            }
+        ];
+            
+
+        var history = " "
+        for(let j = 0; j < meetingDetails.length; j++);
+        history +=`
+        <td>${meetingDetails[0].id}</td>
+        <td>${meetingDetails[0].topic}</td>
+        <td>${meetingDetails[0].meetingId}</td>
+        <td>${meetingDetails[0].userName}</td>
+        <td>${meetingDetails[0].userEmail}</td>
+        `
+    document.getElementById("be-loyel").innerHTML = history;
+
+    const response = await fetch ("http://localhost:4000/zoomhistory",{method:"POST",
+    headers:{'contenr-Type':'application/json'},
+    body:JSON.stringify(meetingDetails)});
+    const parsedResponse = await response.json();
+    console.log(parsedResponse);
+
+       }
+        catch(error){
+
+        }};
+
+        meetingDetails();
+    
+        
+    </script>
+</body>
+</html>
+
+

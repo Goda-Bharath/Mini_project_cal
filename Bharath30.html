@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bharath</title>
+</head>
+<body>
+  <div>
+    <h2>NAme:<span id="q"></span></h2>
+    <h2>Dream:<span id="w"></span></h2>
+    <button onclick="vip()">Click</button>
+  </div>
+  <script>
+    var NAMES = [
+      {
+        NAme:"Bharath yadav",
+        Dream:"IT of the software in the world",
+      },
+      {
+        NAme:"Bharath",
+        Dream:"IT",
+      },
+      {
+        NAme:"Bharath",
+        Dream:"ITeee",
+      },
+      {
+        NAme:"Bharath",
+        Dream:"IT",
+      },
+
+    ]
+    
+      document.getElementById("q").innerHTML = NAMES[0].NAme;
+      document.getElementById("w").innerHTML = NAMES[2].Dream;
+    
+  </script>
+</body>
+</html>

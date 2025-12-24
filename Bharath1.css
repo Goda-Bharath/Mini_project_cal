@@ -1,0 +1,53 @@
+.rr,h3{
+    color:chartreuse ;
+}
+.rr,ul{
+    color: rgb(226, 8, 255);
+    list-style-type:none;
+}
+.rr,p{
+   color: black;
+}
+h1{
+    color: deeppink;
+    text-align: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+#rock{
+    display: flex;
+}
+span{
+    color: aqua;
+}
+h2{
+    color: darkorange;
+}
+
+th,td{
+    border: 2px solid orangered;
+    text-decoration: double;
+    color: blue;
+    padding: 15px;
+
+}
+.pen{
+    color: rgb(255, 0, 0);
+}
+.trash{
+    color: rgb(255, 3, 8);
+}
+.class{
+    color: rgb(81, 255, 0);
+}
+
+#border{
+    border: 1px solid black;
+}
+#border-1{
+    border: 2px solid red;
+}
+
+#bordr-1{
+    border: 1px solid black;
+    margin-right: 68rem;
+}

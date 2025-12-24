@@ -1,0 +1,239 @@
+  
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fresh Fruits & Vegetables</title>
+    <style>
+        body {
+          font-family: Arial, Helvetica, sans-serif;
+        }
+​
+        .container {
+            display: flex;
+        }
+​
+        .category-menu {
+            width: 250px;
+            padding: 10px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+​
+        .category-item {
+            width: 200px;
+            padding: 10px;
+            cursor: pointer;
+            border-radius: 5px;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            background-color: #ddd;
+        }
+​
+        .category-item p {
+            margin: 5px 0 0;
+            font-weight: bold;
+            color: black;
+        }
+​
+        .click-to-change {
+            background-color: rgb(77, 22, 120) !important;
+        }
+​
+        .click-to-change p {
+            color: white !important;
+        }
+​
+        .products {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            padding: 10px;
+        }
+​
+        .product-card {
+            width: 200px;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            text-align: center;
+        }
+​
+        .product-card img {
+            width: 100%;
+            height: auto;
+            border-radius: 5px;
+        }
+​
+        .product-card button {
+            background-color: white;
+            color: rgb(240, 67, 113);
+            border: 1px solid rgb(240, 67, 113);
+            padding: 10px 29px;
+            cursor: pointer;
+            font-size: 13px;
+            font-weight: 700;
+            border-radius: 3px;
+        }
+​
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="category-menu">
+            <div id="i" class="category-item" onclick="filterProducts('All')">
+                <img src="https://cdn.zeptonow.com/production/tr:w-90,ar-120-120,pr-true,f-auto,q-80/cms/sub_category/102e9688-c220-4a0e-bc35-0f0b16de6ad1.png">
+                <p id="o">All</p>
+            </div>
+            <div id="i-one" class="category-item" onclick="filterProducts('Fresh Vegetables')">
+                <img src="https://cdn.zeptonow.com/production/tr:w-90,ar-160-161,pr-true,f-auto,q-80/cms/sub_category/694c07e0-542b-49db-a596-b1f4f4935342.png">
+                <p id="o-one">Fresh Vegetables</p>
+            </div>
+            <div id="i-two" class="category-item" onclick="filterProducts('Fresh Fruits')">
+                <img src="https://cdn.zeptonow.com/production/tr:w-90,ar-160-161,pr-true,f-auto,q-80/cms/sub_category/7e51d0f6-ee57-42f3-98f9-945033ad3e5f.png">
+                <p id="o-two">Fresh Fruits</p>
+            </div>
+        </div>
+        <div class="products" id="productContainer"></div>
+    </div>
+​
+    <script>
+        var freshVegetables = [
+            {
+                id: 1,
+                name: "Capsicum Green",
+                category: "Fresh Vegetables",
+                price: 21,
+                originalPrice: 84,
+                weight: "500g - 600g",
+                img: "https://cdn.zeptonow.com/production/tr:w-400,ar-3000-3000,pr-true,f-auto,q-80/cms/product_variant/8d6abcfe-049d-4de6-8728-d114efd87a3d.jpeg"
+            },
+            {
+                id: 2,
+                name: "Carrot Local",
+                category: "Fresh Vegetables",
+                price: 29,
+                originalPrice: 47,
+                weight: "500g",
+                img: "https://cdn.zeptonow.com/production/tr:w-400,ar-384-347,pr-true,f-auto,q-80/inventory/product/920a880d-72ee-46bc-9571-a8572dbe4f18-c8ff0570-c618-4933-b18c-2c70620d0f29.jpeg"
+            }
+        ];
+​
+        var freshFruits = [
+            {
+                id: 3,
+                name: "Mango Banganapalli",
+                category: "Fresh Fruits",
+                price: 213,
+                originalPrice: 380,
+                weight: "1kg",
+                img: "https://cdn.zeptonow.com/production/tr:w-400,ar-500-500,pr-true,f-auto,q-80/inventory/product/38e844a6-ad10-44b1-86ad-0520f5d62d88-/tmp/20230302-1346011.jpeg"
+            },
+            {
+                id: 4,
+                name: "Mango Sindhura",
+                category: "Fresh Fruits",
+                price: 220,
+                originalPrice: 342,
+                weight: "1kg (Approx. 6 pcs)",
+                img: "https://cdn.zeptonow.com/production/tr:w-0.98,h-0.98,f-auto/cms/product_variant/22d4dbe6-3ba1-496e-a86c-5de1f77da80b.jpg"
+            }
+        ];
+​
+        var allProducts = [
+          {
+                id: 1,
+                name: "Capsicum Green",
+                category: "Fresh Vegetables",
+                price: 21,
+                originalPrice: 84,
+                weight: "500g - 600g",
+                img: "https://cdn.zeptonow.com/production/tr:w-400,ar-3000-3000,pr-true,f-auto,q-80/cms/product_variant/8d6abcfe-049d-4de6-8728-d114efd87a3d.jpeg"
+            },
+​
+          {
+                id: 2,
+                name: "Carrot Local",
+                category: "Fresh Vegetables",
+                price: 29,
+                originalPrice: 47,
+                weight: "500g",
+                img: "https://cdn.zeptonow.com/production/tr:w-400,ar-384-347,pr-true,f-auto,q-80/inventory/product/920a880d-72ee-46bc-9571-a8572dbe4f18-c8ff0570-c618-4933-b18c-2c70620d0f29.jpeg"
+            },
+​
+          {
+                id: 3,
+                name: "Mango Banganapalli",
+                category: "Fresh Fruits",
+                price: 213,
+                originalPrice: 380,
+                weight: "1kg",
+                img: "https://cdn.zeptonow.com/production/tr:w-400,ar-500-500,pr-true,f-auto,q-80/inventory/product/38e844a6-ad10-44b1-86ad-0520f5d62d88-/tmp/20230302-1346011.jpeg"
+            },
+​
+          {
+                id: 4,
+                name: "Mango Sindhura",
+                category: "Fresh Fruits",
+                price: 220,
+                originalPrice: 342,
+                weight: "1kg (Approx. 6 pcs)",
+                img: "https://cdn.zeptonow.com/production/tr:w-0.98,h-0.98,f-auto/cms/product_variant/22d4dbe6-3ba1-496e-a86c-5de1f77da80b.jpg"
+            }
+          ];
+​
+        function displayProducts(products) {
+            var productContainer = document.getElementById("productContainer");
+            productContainer.innerHTML = "";
+​
+            for (var i = 0; i < products.length; i++) {
+                var product = products[i];
+                productContainer.innerHTML += `
+                    <div class="product-card">
+                        <img src="${product.img}" alt="${product.name}">
+                        <h3>${product.name}</h3>
+                        <p><b>₹${product.price}</b> <span style="text-decoration: line-through;">₹${product.originalPrice}</span></p>
+                        <p>${product.weight}</p>
+                        <button>Add to Cart</button>
+                    </div>
+                `;
+            }
+        }
+​
+        displayProducts(allProducts);
+​
+        function filterProducts(category) {
+            var container = document.getElementById("i");
+            var para = document.getElementById("o");
+            var containerOne = document.getElementById("i-one");
+            var paraOne = document.getElementById("o-one");
+            var containerTwo = document.getElementById("i-two");
+            var paraTwo = document.getElementById("o-two");
+​
+            container.classList.remove("click-to-change");
+            para.style.color = "black";
+            containerOne.classList.remove("click-to-change");
+            paraOne.style.color = "black";
+            containerTwo.classList.remove("click-to-change");
+            paraTwo.style.color = "black";
+​
+            if (category === "All") {
+                container.classList.add("click-to-change");
+                para.style.color = "rgb(77, 22, 120)";
+                displayProducts(allProducts);
+            } else if (category === "Fresh Vegetables") {
+                containerOne.classList.add("click-to-change");
+                paraOne.style.color = "rgb(77, 22, 120)";
+                displayProducts(freshVegetables);
+            } else if (category === "Fresh Fruits") {
+                containerTwo.classList.add("click-to-change");
+                paraTwo.style.color = "rgb(77, 22, 120)";
+                displayProducts(freshFruits);
+            }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+#q{
+ position: relative;
+}
+#e{
+  position:absolute;
+}
+#x{
+    position: relative;
+    margin-left: 187px;
+}
+#z{
+    position: relative;
+    margin-left: 187px;
+    margin-top: -19px;
+}
+
+#st{
+    border: 1px solid red;
+    width: 16rem;
+    height: 180px;
+}
+
+.a{
+    box-shadow: 10px 10px 10px 10px #dfdfdf;
+    width: 13rem;
+    shape-outside: margin-box;
+    margin: 20px;
+
+}
+
+.w{
+    margin: 4rem;
+}
+.coder{
+    border-left: 3px solid rgb(17, 0, 255);
+    cursor: pointer;
+    margin: 4px;
+}

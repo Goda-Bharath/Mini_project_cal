@@ -1,0 +1,66 @@
+#rock{
+  position: relative;
+  display: flex;
+  gap: solid white 5px;
+
+}
+
+.bj{
+  padding: 40px;
+  padding: 50px;
+  box-shadow: 50px 50px 50px 50px hsl(0, 0%, 100%);
+  height: 27rem;
+  width: 12rem;
+  right: 45px;
+}
+img{
+  width: 224px;
+  height: 150px;
+  margin-top: -46px;
+  
+}
+.jb{
+  
+  padding: 40px;
+  padding: 50px;
+  box-shadow: 50px 50px 50px 50px hsl(0, 100%, 99%);
+  height: 27rem;
+  width: 12rem;
+  right: 42rem;
+  top: 12rem;
+  position: absolute;
+
+}
+img{
+  width: 224px;
+  height: 150px;
+  margin-top: -46px;
+}
+
+.cv{
+  box-shadow: 10px 10px 10px 10px #decfcf;
+  width: 50rem;
+  height: 180px;
+  padding: 30px;
+  margin: 40px;
+}
+button:hover{
+  box-shadow: 10px 10px 10px #00e1ff;
+ background-color: red;
+ color: white;
+ border-radius: 6px;
+transform:translate(16px 18px);
+margin-bottom: 15px;
+}
+
+#kk{
+  padding: 40px;
+  padding: 50px;
+  box-shadow: 50px 50px 50px 50px hsl(0, 100%, 99%);
+  height: 27rem;
+  width: 12rem;
+  right: 42rem;
+  top: 12rem;
+  position: absolute;
+
+}

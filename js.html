@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    #cv{
+        background-color: black;
+        color: white;
+        border-radius: 5px;
+        cursor: pointer;
+        margin-left: 50px;
+        padding: 15px;
+        border: 2px solid red;
+    }
+  
+</style>
+<body>
+    <div>
+       <h2>firstbusName:--<span id="b" style="color: rgb(255, 0, 0);"></span></h2>
+       <h2>secondbusname:--<span id="q" style="color: gold;"></span></h2>
+       <h2>Thirdbusname:--<span id="w" style="color: violet;"></span></h2>
+       <h2>fourthbusname:--<span id="e" style="color: rgb(132, 20, 57);"></span></h2>
+       <h2>Fifthbusname:--<span id="r" style="color: blue;"></span></h2>
+       <button onclick="coder()" id="cv">Click</button>
+    </div>
+
+    <script>
+        var redbus = [
+            {
+                Busname:"Bharath traveles fast",
+                Startime:"8:20",
+                Endtime:"11:54",
+                Phonenum:9346352287,
+                Male:true,
+                Rating:"3.21",
+                junouryhours:"4h to 7h",
+                Get:["Fullname","Abhi bus","age","19","junory"],
+                feurters:[
+                    {
+                    sleeper:"AC",
+                    Traveling:"Smooth",
+                    Food:"Nice",
+                    bussets:"Neatly",
+                },
+
+                {
+                    sleeper:" non AC",
+                    Traveling:"cleean",
+                    Food:"good",
+                    bussets:"good look",
+                },
+
+                {
+                    sleeper:"free",
+                    Traveling:"slow",
+                    Food:"better",
+                    bussets:"bed like ",
+                },
+
+                {
+                    sleeper:"not free",
+                    Traveling:"fast",
+                    Food:"very good",
+                    bussets:"kings",
+                },
+            ]
+                   
+            }
+        ]
+
+
+          
+        
+        var citybus = [
+            {
+                Busname:"Dhruva traveles fast",
+                Startime:"8:20",
+                Endtime:"11:54",
+                Phonenum:9346352287,
+                Male:true,
+                Rating:"3.21",
+                junouryhours:"4h to 7h",
+                Get:["Fullname","Abhi bus","age","19","junory"],
+                feurters:[
+                    {
+                    sleeper:"AC",
+                    Traveling:"Smooth",
+                    Food:"Nice",
+                    bussets:"Neatly",
+                },
+
+                {
+                    sleeper:" non AC",
+                    Traveling:"cleean",
+                    Food:"good",
+                    bussets:"good look",
+                },
+
+                {
+                    sleeper:"free",
+                    Traveling:"slow",
+                    Food:"better",
+                    bussets:"bed like ",
+                },
+
+                {
+                    sleeper:"not free",
+                    Traveling:"fast",
+                    Food:"very good",
+                    bussets:"kings",
+                },
+                   
+            ]
+
+
+            }
+        ]
+        
+    
+        var villagebus = [
+            {
+                Busname:"Naveen traveles fast",
+                Startime:"8:20",
+                Endtime:"11:54",
+                Phonenum:9346352287,
+                Male:true,
+                Rating:"3.21",
+                junouryhours:"4h to 7h",
+                Get:["Fullname","Abhi bus","age","19","junory"],
+                feurters:[
+                    {
+                    sleeper:"AC",
+                    Traveling:"Smooth",
+                    Food:"Nice",
+                    bussets:"Neatly",
+                },
+
+                {
+                    sleeper:" non AC",
+                    Traveling:"cleean",
+                    Food:"good",
+                    bussets:"good look",
+                },
+
+                {
+                    sleeper:"free",
+                    Traveling:"slow",
+                    Food:"better",
+                    bussets:"bed like ",
+                },
+
+                {
+                    sleeper:"not free",
+                    Traveling:"fast",
+                    Food:"very good",
+                    bussets:"kings",
+                },
+                   
+            ]
+
+
+            }
+        ]
+        
+    
+        var officebus = [
+            {
+                Busname:"wanted traveles fast",
+                Startime:"8:20",
+                Endtime:"11:54",
+                Phonenum:9346352287,
+                Male:true,
+                Rating:"3.21",
+                junouryhours:"4h to 7h",
+                Get:["Fullname","Abhi bus","age","19","junory"],
+                feurters:[
+                    {
+                    sleeper:"AC",
+                    Traveling:"Smooth",
+                    Food:"Nice",
+                    bussets:"Neatly",
+                },
+
+                {
+                    sleeper:" non AC",
+                    Traveling:"cleean",
+                    Food:"good",
+                    bussets:"good look",
+                },
+
+                {
+                    sleeper:"free",
+                    Traveling:"slow",
+                    Food:"better",
+                    bussets:"bed like ",
+                },
+
+                {
+                    sleeper:"not free",
+                    Traveling:"fast",
+                    Food:"very good",
+                    bussets:"kings",
+                },
+                   
+            ]
+
+
+            }
+        ]
+        
+    
+        var schoolbus = [
+            {
+                Busname:"chitra traveles fast",
+                Startime:"8:20",
+                Endtime:"11:54",
+                Phonenum:9346352287,
+                Male:true,
+                Rating:"3.21",
+                junouryhours:"4h to 7h",
+                Get:["Fullname","Abhi bus","age","19","junory"],
+                feurters:[
+                {
+                    sleeper:"AC",
+                    Traveling:"Smooth",
+                    Food:"Nice",
+                    bussets:"Neatly",
+                },
+
+                {
+                    sleeper:" non AC",
+                    Traveling:"cleean",
+                    Food:"good",
+                    bussets:"good look",
+                },
+
+                {
+                    sleeper:"free",
+                    Traveling:"slow",
+                    Food:"better",
+                    bussets:"bed like ",
+                },
+
+                {
+                    sleeper:"not free",
+                    Traveling:"fast",
+                    Food:"very good",
+                    bussets:"kings",
+                },
+                   
+            ]
+
+
+         },
+         {
+          Goda:"Bharath",
+         },
+         {
+            king:"KOtha",
+         }
+        ]
+        
+        console.log(redbus[0].Busname);
+        console.log(citybus[0].Busname);
+        console.log(officebus[0].Busname);
+        console.log(schoolbus[0].Busname);
+        console.log(schoolbus[1].Goda);
+        
+
+     function coder() {
+        
+        document.getElementById("b").innerHTML = redbus[0].Busname;
+        document.getElementById("q").innerHTML = citybus[0].Busname;
+        document.getElementById("w").innerHTML = villagebus[0].Busname;
+        document.getElementById("e").innerHTML = officebus[0].Busname;
+        document.getElementById("r").innerHTML = schoolbus[0].Busname;
+
+     }
+   
+        
+    </script>
+</body>
+</html>
+
+<hr>
+<hr> 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div>
+
+    </div>
+
+    <script>
+        var operters = {
+            Name:"Bharth",
+            Email:"godabharath@123",
+        }
+
+        var view = "Bharath"
+        var see = "godabharath@123"
+
+        var total = view === operters.Name && see === operters.Email;
+        console.log(total);
+    </script>
+</body>
+</html>
+
+
+
+
+

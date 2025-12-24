@@ -1,0 +1,69 @@
+<!--!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="Bharath17.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div id="st">
+        <h2>Book the Bus tickets</h2>
+        <div id="q">
+            <label id="r">Start:-</label>
+            <input type="text"placeholder="Enter" name=""/>
+        </div>
+        <div id="z">
+        <i class="fa-solid fa-user"></i>
+        </div>
+
+       <h3>TO</h3>
+        <div id="e">
+            <label>End:-</label>
+            <input type="text"placeholder="Enter" name=""/>
+        </div>
+        <div id="x">
+        <i class="fa-solid fa-code"></i>
+        </div>
+    </div>    
+</body>
+</html>-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>login page</h1>
+    <input type="text" placeholder="email" name="" id="a"/>
+    <h5>to</h5>
+    <input type="text" placeholder="password" name="" id="s"/>
+    <button onclick="code()">Click to view</button>
+    
+    <script>
+
+        var dukk = {
+            email:"Bharath",
+            password:12345,
+        };
+        function code() {
+            var email = document.getElementById("a").value;
+            var password = document.getElementById("s").value;
+            console.log(email.password);
+
+            if (dukk.email===email&&dukk.password===password){
+                alert("email & password code is matched");
+            }else {
+               alert("code is not matched");
+            }
+        }
+    </script>
+</body>
+</html>
+
+
+

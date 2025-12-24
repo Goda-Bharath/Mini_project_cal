@@ -1,0 +1,93 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    #bigerror{
+        color: rgb(225, 16, 156);
+    }
+</style>
+
+     <div>
+        <label>Options</label>
+        <select id="win" onchange="database()">
+            <option>Ne</option>
+            <option>vip</option>
+            
+        </select>
+     </div>
+     <div>
+        <h1>Names:--<span id="sun"></span></h1>
+     </div>
+
+     <script>
+
+            function database() {
+               var macha = document.getElementById("win").value; 
+               var kotha = document.getElementById("sun");
+         
+            if(macha === "vip"){
+                console.log("Full:",macha);
+                kotha.innerHTML =macha;
+            } else if (macha === "Bharath"){
+                console.log("Full:",macha);
+                kotha.innerHTML =macha
+                kotha.style.color="red"
+            } else if(macha === "chiintu"){
+                console.log("full:",macha);
+                kotha.innerHTML =macha;
+                kotha.style.color="gold"
+            } else if(macha === "yadav"){
+                console.log("full:",macha);
+                kotha.innerHTML =macha;
+                kotha.style.color="blue"
+            } else{
+                console.log("No matches");
+            }
+
+        }
+        
+    </script>
+</body>
+</html> 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <input type="password" placeholder="password" id="form-1"/>
+    <input type="email" placeholder="email" id="form-2"/>
+    <button onclick="whyfroget()">clickonce</button> 
+    <h5 id="bigerror"></h5>
+
+    <script>
+        var t = {
+            Name:"Bharath",
+            Email:"@Bharath123",
+        };
+
+        why1 = "Bharath";
+        why2 = "@Bharath123";
+
+        function whyfroget() {
+            var why1 = document.getElementById("form-1").value;
+            var why2 = document.getElementById("form-2").value;
+
+            var error  = document.getElementById("bigerror");
+
+            var clickevent = ((why1 === t.Name) || (why2 === t.Email))?"Data is matched":"Data is not matched";
+            error.innerHTML =clickevent;
+
+        }
+
+    </script>
+</body>
+</html>

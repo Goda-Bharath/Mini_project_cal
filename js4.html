@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .slide{
+        border-left: 4px solid rgb(136, 255, 0)(136, 255, 0);
+        font-family: Arial, Helvetica, sans-serif;
+        cursor: pointer;
+    }
+    .q{
+        box-shadow: 10px 10px 10px 10px #f2e9e9;
+        width: 250px;
+        display: flex;
+        font-family: Arial, Helvetica, sans-serif;
+
+    }
+</style>
+<body>
+    <div>
+        <div class="q">
+            <img onclick="clicking('All')" src="https://cdn.zeptonow.com/production/tr:w-90,ar-120-120,pr-true,f-auto,q-80/cms/sub_category/102e9688-c220-4a0e-bc35-0f0b16de6ad1.png" id="order-1"/>
+            <h1>All</h1>
+        </div>
+
+        <div class="q" >
+            <img onclick="clicking('Fresh vegtables')" src="https://cdn.zeptonow.com/production/tr:w-90,ar-160-161,pr-true,f-auto,q-80/cms/sub_category/7e51d0f6-ee57-42f3-98f9-945033ad3e5f.png" id="order-2"/>
+            <h1>Fresh vegtables</h1>
+        </div>
+    </div>
+
+    <script>
+
+        function clicking(zepto) {
+            //reset
+            document.getElementById("order-1").classList.remove("slide");
+            document.getElementById("order-2").classList.remove("slide");
+
+           if(zepto === "All"){
+            document.getElementById("order-1").classList.add("slide");
+           } else if (zepto === "Fresh vegtables"){
+            document.getElementById("order-2").classList.add("slide");
+           }
+        }
+    </script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<style>
+    #kick{
+        box-shadow: 7px 7px 7px 7px #cf7171;
+        width: 11rem;
+        height: 106px;
+        margin: 20px;
+        padding: 2rem;
+        position: relative;
+    }
+    #alart-error{
+        color: red;
+    }
+
+</style>
+<body>
+    <diV id="kick">
+        
+        <input type="Name" placeholder="Name" name="" id="q">
+        <div>
+            <input type="pass"placeholder="pas"  name="" id="w">
+        <i style="position: absolute; left: 168px; bottom: 98px; cursor: pointer;" class="fa-solid fa-eye" onclick="togglpasswordIcon()" id="aw"></i>
+        </div>
+        <button onclick="database()">Login</button>
+        <p id="alart-error"></p> 
+        
+        
+    </diV>
+
+    <script>
+        var gig = {
+            Name:"Bharath",
+            Email:"godabharath@123",
+        }
+        var men1 = "Bharath"
+        var men2 = "godabharath@123"
+
+        function database() {
+            men1 = document.getElementById("q").value;
+            men2 = document.getElementById("w").value;
+            var errromeg = document.getElementById("alart-error");
+
+            var Total = ((men1 === gig.Name) && (men2 === gig.Email))?"DNA is matched":"DNA is not matched";
+            errromeg.innerHTML =Total
+            
+       var ispassword = false;
+
+       function togglpasswordIcon() {
+         ispassword ? showpassword (): hideposword();
+         ispassword = ! ispassword;
+       }
+
+       function showpassword() {
+        var bha = document.getElementById("ww");
+        var bha = document.classList.add("fa-eye-slash");
+        var bha = document.classList.remove("fa-eye");
+       }
+
+       function hidepassword() {
+        var bha = document.getElementById("ww");
+        var bha = document.classList.remove("fa-eye-slash");
+        var bha = document.classList.add("fa-eye")
+       }
+    }
+
+    </script>
+</body>
+</html> 
+

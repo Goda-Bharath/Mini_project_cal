@@ -1,0 +1,85 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bharath websites</title>
+    
+</head>
+<style>
+    p{
+        color: red;
+    }
+</style>
+<body>
+    
+    <div>
+        <input type="text" placeholder="Name" name="" id="form-1">
+        <input type="text" placeholder="Phonenum" name="" id="form-2">
+        <button onclick="mass()">Click</button>
+        <p id="alart-error"></p>
+    </div>
+
+    <script>
+        var big = {
+            Name:"Bharath",
+            Phonenum:9346352287,
+        }
+        function mass() {
+        var Name = document.getElementById("form-1").value;
+        var Phonenum = document.getElementById("form-2").value;
+         console.log(Name,Phonenum);
+        }
+    </script>
+</body>
+</html> 
+
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document-sites</title>
+</head>
+<style>
+    #zip{
+        border: 2px solid red;
+        width: 11rem; 
+        margin: 4rem;
+    }
+
+    #AC{
+        color: blue;
+    }
+</style>
+<body>
+    <div id="zip">
+        <label>Name</label>
+        <input type="text" placeholder="Name" name="" id="be-1">
+
+        <label>Email</label>
+        <input type="text" placeholder="Email" name="" id="be-2" >
+
+        <label>Phonenum</label>
+        <input type="text" placeholder="Phonenum" name="" id="be-3">
+
+        <label>Student deaitles</label>
+        <input type="text" placeholder="Student deaitles" name="" id="be-4">
+
+        <button onclick="masscoder()" id="AC">click To view</button>
+    </div>
+    
+    <script>
+        function  masscoder() {
+            document.getElementById("be-1").value = "Bharath";
+            document.getElementById("be-2").value = "@Godabharath";
+            document.getElementById("be-3").value = 9346352287;
+            document.getElementById("be-4").value = "full filled";
+        }
+      
+    </script>
+</body>
+</html> 
+
+
+

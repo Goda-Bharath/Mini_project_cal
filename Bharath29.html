@@ -1,0 +1,63 @@
+ <html>
+    <head>
+        <link rel="stylesheet" href="Bharath29.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    </head>
+
+    <body>
+
+    <div>
+        <div id="big">
+            <i class="fa-solid fa-book-open"></i>
+            <h2 id="q"  >Courses</h2>
+            <ul>
+                <li onclick="web('Home')" id="a">Home</li>
+                <li onclick="web('Courses')" id="s">Courses</li>
+                <li id="d">About</li>
+                <li id="f">Blog</li>
+                <li id="g">Contact</li>
+                <button id="h">Join</button>
+                <button id="j">Login</button>
+            </ul>
+        </div>
+
+        <div id="background">
+            <h1>online learning platfrom</h1>
+            <p>Bulid skills with courses and certificates online from world class univarsites and Top Mnc compines</p>
+            <button id="z">Join Now free</button>
+        </div>
+
+        <div id="c">
+            <i class="fa-solid fa-book"></i>
+            <h2>60+ UX courses</h2>
+            <p id="p" >The automated pro\s all your websites tasks.</p>
+        </div>
+
+        <div id="b">
+            <i class="fa-solid fa-chalkboard-user"></i>
+            <h2>Expeart instrution</h2>
+            <p id="o">The automated process all your websites tasks.</p>
+        </div>
+
+        <div id="v">
+            <i class="fa-solid fa-clock"></i>
+            <h2>Life time Ascess</h2>
+            <p id="i">The automated all your websites tasks.</p>
+        </div>
+    </div>
+
+    <script>
+        function web(site) {
+
+            document.getElementById("a").classList.remove("deloveper");
+            document.getElementById("s").classList.remove("deloveper");
+
+            if(site === "Home"){
+                document.getElementById("a").classList.add("deloveper");
+            } else if(site === "Courses"){
+                document.getElementById("s").classList.add("deloveper");
+            }
+        } 
+    </script>
+    </body>
+</html> 

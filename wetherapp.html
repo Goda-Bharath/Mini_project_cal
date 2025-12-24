@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Futuristic Weather App</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap');
+        body {
+            font-family: 'Orbitron', sans-serif;
+            background-image: url('https://images.unsplash.com/photo-1542382106-91e8436440f8?ixlib=rb-4.0.3&q=80&fm=jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+    </style>
+</head>
+<body class="flex items-center justify-center min-h-screen text-white p-4 bg-gradient-to-br from-gray-800 to-black bg-opacity-180 "></body>
+    <div class="bg-gradient-to-br from-blue-400 to-black bg-opacity-70 backdrop-filter backdrop-blur-lg rounded-3xl shadow-2xl p-8 max-w-md w-full border border-gray-700 transform transition-transform duration-500 hover:scale-105">
+        <div id="Weather" class="text-center space-y-4">
+            <h1 id="weather" class="text-4xl font-bold tracking-wider text-teal-400 animate-pulse">
+                <span role="img" aria-label="futuristic-weather-icon">🌤</span> 
+                Weather Hub 
+            </h1>
+            <div class="flex flex-col items-center mt-6">
+                <img id="weather-icon" src="https://openweathermap.org/img/wn/04d@4x.png" alt="Weather Condition" class="w-24 h-24 mb-4 filter drop-shadow-lg animate-fade-in">
+                <h2 class="temperature text-7xl font-extrabold text-white">30°C</h2>
+                <h2 class="city text-3xl font-light text-gray-300 mt-2">Delhi</h2>
+            </div>
+            <h4 class="text-sm text-gray-400 mt-4 border-t border-gray-600 pt-4">11:34 AM - Monday 2025-08-11</h4>
+            <h5 class="condition text-xl font-medium text-teal-300">Mist</h5>
+        </div>
+        <hr class="my-6 border-gray-600">
+        <div id="search" class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+            <input id="type" type="search" placeholder="Search your Location" class="flex-1 px-4 py-3 rounded-full bg-gray-800 text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-teal-400 transition-all duration-300 text-sm"/>
+            <button id="button" class="bg-red-600 hover:bg-teal-500 text-red font-bold py-3 px-6 rounded-full shadow-lg transition-all duration-300 transform hover:-translate-y-1 hover:shadow-xl focus:outline-none focus:ring-2 focus:ring-teal-800 focus:ring-offset-2">
+                Search
+            </button>
+        </div>
+    </div>
+    <script src="wetherapp.js"></script>
+</body>
+</html>

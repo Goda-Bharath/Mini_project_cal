@@ -1,0 +1,74 @@
+<!--!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+   <script>
+ function calculatemax(b1,b2,b3) {
+  var max=b1+b2+b3;
+  console.log(max);
+ };
+calculatemax(6,6,6);
+
+
+function fullname(firstname,secondname) {
+  var fullname=firstname+"  "+secondname;
+  console.log(fullname);
+};
+var fullname=fullname("GODA","BHARATH")
+</script>
+</body>
+</html>-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="Bharath17.css">
+</head>
+<body>
+  <div>
+     <h1>Forfesnaiol Deatiles</h1>
+     <h3>Fullname;<span id="k"></span></h3>
+     <h3>Which company;<span id="j"></span></h3>
+     <h3>Which type;<span id="h"></span></h3>
+     <h3>Location;<span id="g"></span></h3>
+     <h3>Adress:<span id="z"></span></h3>
+  </div>
+  <button onclick="studenttribe()">Click to view</button>
+  <select>
+    
+    <option>Chief excute officer</option>
+    <option>Manager</option>
+    <option>Human Resoures</option>
+    <option>Software application product</option>
+  </select>
+
+
+  <script>
+   function studenttribe() {
+    var raja = {
+      Fullname:"Bharath",
+      Whichcompany:"Delottie",
+      Whichtype:"Alpha",
+      location:"Doma",
+      Adress:{
+        Block:"b block",
+        phase:"4th phase",
+        Rout:4,
+      },
+    };
+    document.getElementById("k").innerHTML = raja.Fullname;
+    document.getElementById("j").innerHTML = raja.Whichcompany;
+    document.getElementById("h").innerHTML = raja.Whichtype;
+    document.getElementById("g").innerHTML = raja.location;
+    document.getElementById("z").innerHTML = raja.Adress.phase + ",".Adress.Block+",".Adress.Rout+",";
+
+   };
+  </script>
+</body>
+</html>

@@ -1,0 +1,101 @@
+ul{
+    display: flex;
+    margin-left: 15rem;
+    margin-top: -4rem;
+}
+li{
+    list-style-type: none;
+    padding: 36px;
+}
+#g{
+    margin-top: 35px;
+}
+#w{
+    margin-top: 35px;
+    margin-left: 33px;
+}
+#showdow{
+    box-shadow: 8px 8px 8px 8px #cfcfcf;
+    margin-left: 3px;
+    position: fixed;
+    border: 1px solid black;
+    border-radius: 7px;
+    padding: 4px;
+    top: 0px;
+    width: 97%;
+    background-color: white;
+    color: rgb(0, 0, 0);
+    
+}
+img{
+    margin-top: 19px;
+    padding: 4px;
+}
+
+.web{
+    border-bottom: 2px solid rgb(136, 125, 0);
+    cursor: pointer;
+}
+
+
+button{
+    background-color: orangered;
+    color: white;
+    border-radius: 8px;
+    height: 35px;
+    margin-top: 26px;
+    margin-left: 3rem;
+    animation: Bharath;
+    animation-duration:3s ;
+    animation-delay: 4s;
+    border: 2px solid rgb(255, 200, 0) ;
+
+}
+@keyframes Bharath{
+    form{
+        background-color: rgb(13, 0, 255);
+    }
+    to{
+        background-color: aqua;
+    }
+}
+
+#form{
+    border-bottom: 3px solid rgb(0, 255, 242);
+    border-top: 3px solid red;
+    border-left: 3px solid rgb(255, 174, 0);
+    border-right: 3px solid rgb(255, 0, 255);
+    width: 12rem;
+    padding: 42px;
+    cursor: pointer;
+    background-color: rgb(255, 255, 255);
+    color: whitesmoke;
+    margin: 5rem;
+    height: 18rem;
+}
+#Email{
+    color: crimson;
+}
+#Password{
+    color: rgb(0, 255, 0);
+}
+#Phone-number{
+    color: rgb(0, 175, 206);
+}
+#web-page{
+    color: rgb(226, 124, 0);
+    text-decoration: 3px solid red underline;
+    text-align: center;
+}
+.q{
+    border: 3px solid rgb(204, 82, 0);
+    border-radius: 8px;
+}
+p{
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+}
+span{
+    color: rgb(255, 0, 0);
+    text-decoration: underline 2px solid black;
+}

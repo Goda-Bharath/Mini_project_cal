@@ -1,0 +1,81 @@
+/* ul,li{
+    display: flex;
+    background-color: rgb(0, 0, 0);
+    color: rgb(216, 184, 0);
+    padding-right: 8rem;
+}
+p{
+    border: 2px solid  pink;
+    width: 24rem;
+    padding: 20px;
+    margin: 3opx;
+    position: relative;
+    border-radius: 10px;
+    color: deeppink;
+
+}
+span{
+    color: rgb(255, 255, 255);
+} */
+
+#m{
+    border: 2px solid rgb(255, 255, 255);
+    width: 34rem;
+    box-shadow: 10px 10px 8px 10px #ffd9d9;
+    border-radius: 20px;
+    margin: 10px;
+}
+button:hover{
+    color: orangered;
+    border-radius: 9px;
+    cursor: pointer;
+    background-color: aqua;
+}
+i{
+    padding: 10px;
+}
+#d{
+    display: flex;
+    padding: 30px;
+    flex-wrap: wrap;
+}
+#a{
+    border: 2px solid rgb(255, 252, 252);
+    width: 34rem;
+    box-shadow: 10px 10px 8px 10px #ffd9d9;
+    border-radius: 20px;
+    margin: 10px;
+    position: relative;
+    right: -30px;
+}
+
+#p{
+    border: 1px solid gold;
+    margin: 40px;
+    width: 172px;
+}
+
+#o{
+    border: 2px solid rgb(255, 252, 252);
+    width: 34rem;
+    box-shadow: 10px 10px 8px 10px #ffd9d9;
+    border-radius: 20px;
+    margin: 10px;
+    position: relative;
+    right: -28px;
+    top: 11px;
+}
+
+#u{border: 2px solid rgb(255, 252, 252);
+    width: 34rem;
+    box-shadow: 10px 10px 8px 10px #ffd9d9;
+    border-radius: 20px;
+    margin: 10px;
+    position: relative;
+    right: 5px;
+    top: 11px;
+
+}
+#big{
+    position: fixed;
+}

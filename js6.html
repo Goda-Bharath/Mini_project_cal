@@ -1,0 +1,179 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    #zip{
+        border: 1px solid rgb(214, 2, 2);
+        justify-items: center;
+    }
+</style>
+<body>
+    <div>
+        <h1 id="work"></h1>
+    </div>
+    <script>
+        var chintulist = [
+            {
+                travelAgency: "Vikram Travels",
+                busType: "Volvo 9600 Multi-Axle A/C Sleeper (2+1)",
+                departureTime: "21:00",
+                travelDuration: "09h 25m",
+                arrivalTime: "06:25",
+                travelDate: "08-Mar",
+                rating: 4.9,
+                totalRatings: 768,
+                startingPoint: "Gachibowli",
+                destination: "Anand Rao Circle",
+                price: 1619,
+                availableSeats: 15,
+                singleSeatsAvailable: 2,
+                amenities: ["Live Tracking", "Charging Point", "Blanket", "Water Bottle", "Reading Light", "Television"],
+                links: {
+                    amenities: "Amenities",
+                    busPhotos: "Bus Photos",
+                    boardingDroppingPoints: "Boarding & Dropping Points",
+                    reviews: "Reviews",
+                    bookingPolicies: "Booking Policies"
+                }
+            },
+            {
+                travelAgency: "Orange Travels",
+                busType: "Mercedes Benz Multi-Axle A/C Sleeper (2+1)",
+                departureTime: "22:30",
+                travelDuration: "08h 45m",
+                arrivalTime: "07:15",
+                travelDate: "08-Mar",
+                rating: 4.7,
+                totalRatings: 580,
+                startingPoint: "Madhapur",
+                destination: "Majestic",
+                price: 1750,
+                availableSeats: 10,
+                singleSeatsAvailable: 3,
+                amenities: ["WiFi", "Charging Point", "Blanket", "Water Bottle", "GPS Tracking", "Personal TV"],
+                links: {
+                    amenities: "Amenities",
+                    busPhotos: "Bus Photos",
+                    boardingDroppingPoints: "Boarding & Dropping Points",
+                    reviews: "Reviews",
+                    bookingPolicies: "Booking Policies"
+                }
+            },
+            {
+                travelAgency: "SRS Travels",
+                busType: "Scania A/C Multi-Axle Sleeper (2+1)",
+                departureTime: "20:45",
+                travelDuration: "10h 10m",
+                arrivalTime: "07:55",
+                travelDate: "08-Mar",
+                rating: 4.5,
+                totalRatings: 620,
+                startingPoint: "Kukatpally",
+                destination: "K.R. Market",
+                price: 1499,
+                availableSeats: 12,
+                singleSeatsAvailable: 1,
+                amenities: ["Charging Point", "Water Bottle", "Reading Light", "Television", "Live Tracking"],
+                links: {
+                    amenities: "Amenities",
+                    busPhotos: "Bus Photos",
+                    boardingDroppingPoints: "Boarding & Dropping Points",
+                    reviews: "Reviews",
+                    bookingPolicies: "Booking Policies" 
+                }
+            },
+            {
+                travelAgency: "VRL Travels",
+                busType: "Volvo B11R Multi-Axle Semi-Sleeper (2+2)",
+                departureTime: "23:15",
+                travelDuration: "09h 50m",
+                arrivalTime: "09:05",
+                travelDate: "08-Mar",
+                rating: 4.8,
+                totalRatings: 845,
+                startingPoint: "Ameerpet",
+                destination: "Majestic",
+                price: 1899,
+                availableSeats: 8,
+                singleSeatsAvailable: 2,
+                amenities: ["WiFi", "Live Tracking", "Blanket", "Charging Point", "Personal TV"],
+                links: {
+                    amenities: "Amenities",
+                    busPhotos: "Bus Photos",
+                    boardingDroppingPoints: "Boarding & Dropping Points",
+                    reviews: "Reviews",
+                    bookingPolicies: "Booking Policies"
+                }
+            },
+            {
+                travelAgency: "Kaveri Travels",
+                busType: "Ashok Leyland A/C Sleeper (2+1)",
+                departureTime: "22:00",
+                travelDuration: "10h 30m",
+                arrivalTime: "08:30",
+                travelDate: "08-Mar",
+                rating: 4.6,
+                totalRatings: 530,
+                startingPoint: "Miyapur",
+                destination: "Kalasipalya",
+                price: 1399,
+                availableSeats: 18,
+                singleSeatsAvailable: 4,
+                amenities: ["Charging Point", "Water Bottle", "Reading Light", "Television", "GPS Tracking"],
+                links: {
+                    amenities: "Amenities",
+                    busPhotos: "Bus Photos",
+                    boardingDroppingPoints: "Boarding & Dropping Points",
+                    reviews: "Reviews",
+                    bookingPolicies: "Booking Policies"
+                }
+            },
+
+            {
+                travelAgency: "Bharath Travels",
+                busType: "Volvo 9600 Multi-Axle A/C Sleeper (2+1)",
+                departureTime: "21:00",
+                travelDuration: "09h 25m",
+                arrivalTime: "06:25",
+                travelDate: "08-Mar",
+                rating: 4.9,
+                totalRatings: 768,
+                startingPoint: "Gachibowli",
+                destination: "Anand Rao Circle",
+                price: 1619,
+                availableSeats: 15,
+                singleSeatsAvailable: 2,
+                amenities: ["Live Tracking", "Charging Point", "Blanket", "Water Bottle", "Reading Light", "Television"],
+                links: {
+                    amenities: "Amenities",
+                    busPhotos: "Bus Photos",
+                    boardingDroppingPoints: "Boarding & Dropping Points",
+                    reviews: "Reviews",
+                    bookingPolicies: "Booking Policies"
+                }
+            },
+        ];
+
+        var heard = ""
+        for(k = 0; k <chintulist.length; k++){
+            heard+=`
+            <p id="zip">${chintulist[k].travelAgency}</p>
+            <strong>${chintulist[k].travelDuration}</strong>
+            
+            
+            
+            `
+        }
+        document.getElementById("work").innerHTML =heard;
+
+    </script>
+</body>
+</html>
+
+
+

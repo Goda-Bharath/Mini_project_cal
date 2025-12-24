@@ -1,0 +1,98 @@
+ <html>
+    <head>
+        <link rel="stylesheet" href="Bharath19.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    </head>
+
+    <body>
+        <ul>
+            <li onclick="kotha('Men ware')" id="k"><i class="fa-solid fa-user"></i>Men ware</li>
+            <li onclick="kotha('Women ware')" id="l"><i class="fa-solid fa-home"></i>Women ware</li>
+            <li onclick="kotha('kids ware')" id="m"><i class="fa-solid fa-code"></i>kids ware</li>
+            <li onclick="kotha('sports ware')" id="n"><i class="fa-solid fa-user"></i>sports ware</li>
+            <li onclick="kotha('Party ware')" id="o"><i class="fa-solid fa-home"></i>Party ware</li>
+        </ul>
+    </body>
+    <script>
+        function kotha(king) {
+            
+                document.getElementById("k").classList.remove("swiss");
+                document.getElementById("l").classList.remove("w");
+                document.getElementById("m").classList.remove("i");
+                document.getElementById("n").classList.remove("s");
+                document.getElementById("o").classList.remove("r");
+           
+              switch (king) {
+                case "Men ware":{
+                   document.getElementById("k").classList.add("swiss");
+                    break;
+                 }
+              }
+
+             switch (king) {
+                case "Women ware":{
+                     document.getElementById("l").classList.add("w");
+                 break;
+             }
+             }
+
+             switch (king) {
+                case "kids ware":{
+                    document.getElementById("m").classList.add("i");
+                    break;
+                 }
+              }
+
+            switch (king) {
+               case "sports ware":{
+                   document.getElementById("n").classList.add("s");
+                    break;
+               }
+             }
+
+              switch (king) {
+                case "Party ware":{
+                    document.getElementById("o").classList.add("r");
+                     break;
+                }
+             }
+             
+            
+            if (king === "Men ware") {
+                document.getElementById("k").classList.add("swiss");
+            } else if (king === "Women ware") {
+                document.getElementById("l").classList.add("w");
+            } else if (king === "kids ware") {
+                document.getElementById("m").classList.add("i");
+            } else if (king === "sports ware") {
+                document.getElementById("n").classList.add("s");
+            } else if(king === "Party ware") {
+                document.getElementById("o").classList.add("r");
+            }
+        }
+    </script>
+</html> 
+
+
+<html>
+    <head>
+        <link rel="stylesheet" href="Bharath19.css">
+    </head>
+
+    <body id="x">
+        <input type="text" placeholder="Email" name="" id="q"/>
+        <h3>TO</h3>
+        <input type="text" placeholder="Password" name="" id="w"/>
+        <h4>User can to Login & <span style="color: rgb(0, 0, 230);">sing</span></h4>
+        <button onclick="flora()">Click</button>
+
+        <script>
+            alert("Loing the website.com")
+            function flora() {
+                var Email = document.getElementById("q").value;
+                var Password = document.getElementById("w").value;
+                console.log(Email,Password);
+            }
+        </script>
+    </body>
+</html>

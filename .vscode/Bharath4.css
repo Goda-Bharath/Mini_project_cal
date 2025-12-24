@@ -1,0 +1,62 @@
+button:hover{
+    color: rgb(253, 255, 239);
+    background-color: rgb(255, 9, 9);
+    border-radius: 12px;
+    justify-content: center;
+    transition: ease-in-out 2s 0s;
+    
+}
+h2{
+    color: red;
+}
+h4:hover{
+    color: aqua;
+    background-color: brown;
+}
+
+.dukk{
+    border: 2px solid rgb(42, 15, 221);
+    margin: 10px;
+    padding: 4px;
+    height: 170px;
+    overflow:scroll;
+    position: relative;}
+p{
+    color: rgb(223, 13, 72);
+    padding: 7px;
+    
+}
+
+
+.rusk{
+    color: darkmagenta;
+
+}
+
+h5{
+    color: rgb(255, 140, 0);
+}
+h6{
+    color: brown;
+}
+
+#rock{
+    display: grid;
+    grid-template-columns: auto auto auto ;
+    grid-template-rows: auto;
+    justify-content: center;
+    
+}
+.hey{
+    border: 2px solid gold;
+    margin: 50px;
+    padding: 50px;
+    height: 70px;
+    border-radius: 10px;
+    width: 100px;
+     box-shadow: 10px 10px 8px 10px #ffdf2d;
+}
+span{
+  animation: backwards;
+
+}

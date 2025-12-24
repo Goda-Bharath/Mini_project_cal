@@ -1,0 +1,179 @@
+<!-- <html>
+    <head>
+        <link rel="stylesheet" href="">
+    </head>     
+ <style>
+    #q{
+        border: 2px solid black;
+        margin: 30px;
+        padding: 40px;
+        background-color: aquamarine;
+        border-radius: 15px;
+        width: 45rem;
+        position: relative;
+    }
+    a{
+        padding: 19rem;
+    }
+    
+    #x{
+        color: red;
+    }
+    #p{
+        color: black;
+        right: 32rem;
+        position: absolute;
+        top: 181px;
+    }
+    h1{
+        text-align: center;
+    }
+    
+    .vip,span{
+        padding: 0px;
+        margin: 10px;
+        border-radius: 4px;
+    
+    }
+    #m,span{
+    background-color: rgb(107, 74, 74);
+
+    }
+ </style>
+ <body>
+    <div id="q">
+        <h1>New html New class</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Deserunt labore eum 
+        beatae nesciunt, voluptate numquam officiis dicta atque at. Praesentium rerum alias
+        aut delectus modi quos laboriosam tenetur doloribus fugit.</p>
+        <p><span id="x">Reload</span> <span id="p">Submit</span></p>
+
+        <div class="vip"><span class="m">Blast</span><span>PIR</span><span>sib</span><span>http</span><span>swiss</span><span>Gap</span>
+        <span>constant</span><span>liner</span><span>Affine</span><span>gap opening</span><span>gap extantion</span>
+        <span>convex</span><span>porfile based</span></div>
+        <a href="https://www.zomato.com/">Clck the link</a>
+    </div>
+    </body>
+</html>
+ -->
+
+<html>
+
+<head>
+    <link rel="stylesheet" href="Bharath19.css">
+</head>
+
+<body>
+    <h3 style="color: green;">Students Deatiles</h3>
+    <table>
+        <thead>
+            <tr>
+                <th>student Name</th>
+                <th>Class</th>
+                <th>Seaction</th>
+                <th>Mother Name</th>
+                <th>Father Name</th>
+                <th colspan="2">Numbers</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>Bharath</td>
+                <td>Degree 2nd year</td>
+                <td>Bsc life seince</td>
+                <td>Syathamma</td>
+                <td>Venkatahia</td>
+                <td>9346352287</td>
+                <td>9346352287</td>
+            </tr>
+
+            <tr>
+                <td>Praveen</td>
+                <td>1st year</td>
+                <td>MPC</td>
+                <td>Syathamma</td>
+                <td>Venkatahia</td>
+                <td>9346352287</td>
+                <td>9346352287</td>
+            </tr>
+
+            <tr>
+                <td>Lasya</td>
+                <td>10th class</td>
+                <td>ssc</td>
+                <td>Syathamma</td>
+                <td>Venkatahia</td>
+                <td>9346352287</td>
+                <td>9346352287</td>
+            </tr>
+
+        </tbody>
+    </table>
+</body>
+
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        a = 1
+        b = 2
+        m = a + b;
+        console.log(a + b);
+
+        var h = "Bharath yadav"
+        console.log(h);
+        var k = ["a", "s", "d"];
+        console.log(k.push("bh"));
+
+    </script>
+</body>
+
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div>
+        <input type="text" placeholder="Name" name="" id="q"><br>
+        <input type="text" placeholder="Email" name="" id="w"><br>
+        <button onclick="database()">Click</button>
+        <p id="errro-meg"></p>
+    </div>
+    <script>
+        var gig = {
+            Name: "Bharath",
+            Email: 'godabharath@',
+        }
+
+        var st1 = "Bharath"
+        var st2 = "godabharath@"
+
+        function database() {
+            var st1 = document.getElementById("q").value;
+            var st2 = document.getElementById("w").value;
+            var alarterror = document.getElementById("errro-meg");
+
+            var Total = ((st1 === gig.Name) && (st2 === gig.Email)) ? "DAta is matched" : "DAta is missmatched"
+            alarterror.innerHTML = Total;
+        }
+    </script>
+</body>
+
+</html>

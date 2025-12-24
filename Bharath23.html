@@ -1,0 +1,68 @@
+<!-- <html>
+    <head>
+        <link rel="stylesheet" href="Bharath17.css">
+    </head>
+    <body>
+        <script>
+            var swiss = "Bharath"
+
+            if (swiss=="Yadav"){
+                console.log("Bharath:",swiss);
+                alert("Fullname");
+            } else if (swiss=="Bharath"){
+                console.log("Nickname:",swiss);
+                alert("Not fullname");
+            } else {
+                console.log("No names");
+                alert("no names matches");
+            }
+        </script>
+    </body>
+</html> -->
+
+<html>
+    <head>
+        <link rel="stylesheet" href="Bharath17.css">
+    </head>
+    <body>
+        <script>
+            var yadav = [
+                "q",
+                "w",
+                "e",
+                "r",
+                "t",
+                "y",
+
+            ];
+            yadav.push("x");
+            console.log(yadav);
+
+            var chintu = [
+                "a",
+                "s",
+                "d",
+                "f",
+                "g",
+                "h",
+            ];
+          var allmix = yadav.concat(yadav,chintu)
+           console.log(allmix);
+
+         var king = yadav.indexOf("y");
+         console.log(king);
+
+         var dude = {
+            Name:"Bharath",
+            Group:"Bsc",
+            Class:"2nd year",
+            Dearm:"software",
+         };
+
+         console.log(Object.keys(dude));
+         console.log(Object.values(dude));
+         console.log(Object.entries(dude));
+         console.log(Object.freeze(dude));
+        </script>
+    </body>
+</html>

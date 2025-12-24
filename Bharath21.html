@@ -1,0 +1,160 @@
+<!--!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <div>
+    <h1>More deatiles</h1>
+    <h3>Name:-<span style="color: blueviolet;" id="q"></span></h3>
+    <h3>cmpany:-<span style="color: deeppink;" id="w"></span></h3>
+    <h3>location:-<span style="color: chartreuse;" id="e"></span></h3>
+  </div>
+  <button onclick="st()">Click to view</button>
+
+  <script>
+    function st() {
+      var it={
+        name:"Bharath",
+        companys:"It compenies",
+        location:"Hitaech city",
+      };
+      document.getElementById("q").innerHTML=it.name;
+      document.getElementById("w").innerHTML=it.companys;
+      document.getElementById("e").innerHTML= it.location;
+    }
+  </script>
+</body>
+</html>-->
+
+<html>
+  <head>
+    <link rel="stylesheet" href="Bharath17.css">
+  </head>
+  <body class="w">
+    <h1>Web site for zepoto</h1>
+    <div onclick="mass('All')" id="p" class="a" >
+      <img src="https://cdn.zeptonow.com/production/tr:w-90,ar-120-120,pr-true,f-auto,q-80/cms/sub_category/102e9688-c220-4a0e-bc35-0f0b16de6ad1.png"/>
+      <h4>All</h4>
+    </div>
+    
+    <div onclick="mass('Fresh Vegetables')" id="o" class="a" >
+      <h3>Fresh Vegetables</h3>
+        <img src="https://cdn.zeptonow.com/production/tr:w-90,ar-160-161,pr-true,f-auto,q-80/cms/sub_category/694c07e0-542b-49db-a596-b1f4f4935342.png"/>
+    </div>
+
+    <div  onclick="mass('Fresh fruites')" id="i" class="a">
+      <h3>Fresh fruites</h3>
+        <img src="https://cdn.zeptonow.com/production/tr:w-90,ar-160-161,pr-true,f-auto,q-80/cms/sub_category/7e51d0f6-ee57-42f3-98f9-945033ad3e5f.png"/>
+    </div>
+
+    <div onclick="mass('Leafy, Herbs & Seasonings')" id="u" class="a">
+      <h3>Leafy, Herbs & Seasonings</h3>
+      <img src="https://cdn.zeptonow.com/production/tr:w-90,ar-160-161,pr-true,f-auto,q-80/cms/sub_category/63d60637-1717-4eb3-9df3-a9bfb6f05d49.png"/>
+    </div>
+
+    <div onclick="mass('Exotics & Premium')" id="y" class="a">
+      <h3>Exotics & Premium</h3>
+      <img src="https://cdn.zeptonow.com/production/tr:w-90,ar-480-480,pr-true,f-auto,q-80/cms/sub_category/c82b4bac-d830-46e3-a6d3-ac8934abc9f5.png"/>
+    </div>
+
+    <div onclick="mass('Organics & Hydroponics')" id="t" class="a">
+      <h3>Organics & Hydroponics></h3>
+      <img src="https://cdn.zeptonow.com/production/tr:w-90,ar-480-480,pr-true,f-auto,q-80/cms/sub_category/8eaac110-0f14-47d3-b986-b024f107aba3.png"/>
+    </div>
+
+    <div onclick="mass('Cuts & Sprouts')" id="r" class="a">
+      <h3>Cuts & Sprouts</h3>
+      <img src="https://cdn.zeptonow.com/production/tr:w-90,ar-480-480,pr-true,f-auto,q-80/cms/sub_category/f3282f5f-6ab2-4998-977f-926d86bcbb56.png"/>
+    </div>
+
+    <div onclick="mass('Flowers and Leaves')" id="e"  class="a">
+      <h3>Flowers and Leaves</h3>
+      <img src="https://cdn.zeptonow.com/production/tr:w-90,ar-120-120,pr-true,f-auto,q-80/cms/sub_category/bd21967b-db0e-4cc5-9ea2-5ba1571d58d1.png"/>
+    </div>
+
+    <div onclick="mass('Plants & Gardening')" id="w" class="a">
+      <h3>Plants & Gardening</h3>
+      <img src="https://cdn.zeptonow.com/production/tr:w-90,ar-480-480,pr-true,f-auto,q-80/cms/sub_category/7194d5a4-c6a3-4a8c-9749-474e44bf5519.png"/>
+    </div>
+
+    <div onclick="mass('Dried & Dehydrate')" id="q" class="a">
+      <h3>Dried & Dehydrate</h3>
+      <img src="https://cdn.zeptonow.com/production/tr:w-90,ar-480-480,pr-true,f-auto,q-80/cms/sub_category/30ac1f73-9e06-4c8f-a8ea-fda0903cb390.png"/>
+    </div>
+
+    <div onclick="mass('Fresh jusices')" id="j" class="a">
+      <h3>Fresh jusices</h3>
+      <img src="https://cdn.zeptonow.com/production/tr:w-90,ar-120-120,pr-true,f-auto,q-80/cms/sub_category/70d622d9-2b18-4adb-97cd-5faab58810c8.png"/>
+    </div>
+
+    <div onclick="mass('Fresh Salads & Juices')" id="k" class="a">
+      <h3>Fresh Salads & Juices</h3>
+      <img src="https://cdn.zeptonow.com/production/tr:w-90,ar-120-120,pr-true,f-auto,q-80/cms/sub_category/83dee49f-4a38-4de1-b47e-8c427cb5c664.png"/>
+    </div>
+    <script>
+
+      function mass(dontgiveup) {
+
+        document.getElementById("p").classList.remove("coder");
+        document.getElementById("o").classList.remove("coder");
+        document.getElementById("i").classList.remove("coder");
+        document.getElementById("y").classList.remove("coder");
+        document.getElementById("t").classList.remove("coder");
+        document.getElementById("r").classList.remove("coder");
+        document.getElementById("e").classList.remove("coder");
+        document.getElementById("w").classList.remove("coder");
+        document.getElementById("q").classList.remove("coder");
+        document.getElementById("j").classList.remove("coder");
+        document.getElementById("k").classList.remove("coder");
+
+      //   if (dontgiveup === "All"){
+      // //     document.getElementById("p").classList.add("coder");
+      //   } else if(dontgiveup === "Fresh Vegetables"){
+      //     document.getElementById("o").classList.add("coder");
+      //   } else if (dontgiveup === "Fresh fruites"){
+      //     document.getElementById("i").classList.add("coder");
+      //   } else if (dontgiveup === "Leafy, Herbs & Seasonings"){
+      //     document.getElementById("u").classList.add("coder");
+      //   } else if(dontgiveup === "Exotics & Premium"){
+      //     document.getElementById("y").classList.add("coder");
+      //   } else if(dontgiveup === "Organics & Hydroponics"){
+      //     document.getElementById("t").classList.add("coder");
+      //   } else if(dontgiveup === "Cuts & Sprouts"){
+      //     document.getElementById("r").classList.add("coder");
+      //   } else if(dontgiveup === "Flowers and Leaves"){
+      //     document.getElementById("e").classList.add("coder");
+      //   }else if(dontgiveup === "Plants & Gardening"){
+      //     document.getElementById("w").classList.add("coder");
+      //   } else if(dontgiveup === "Dried & Dehydrate"){
+      //     document.getElementById("q").classList.add("coder");
+      //   } else if(dontgiveup === "Fresh jusices"){
+      //     document.getElementById("j").classList.add("coder");
+      //   } else if (dontgiveup === "Fresh Salads & Juices"){
+      //     document.getElementById("k").classList.add("coder");
+      //   }
+      // }
+
+     switch(dontgiveup){
+      case"All":{
+        document.getElementById("p").classList.add("coder");
+        break;
+      }
+    }
+      
+      switch(dontgiveup){
+        case"Fresh Vegetables":{
+          document.getElementById("o").classList.add("coder");
+          break;
+        }
+      }
+     
+  }
+    </script>
+
+  </body>
+</html>
+
+

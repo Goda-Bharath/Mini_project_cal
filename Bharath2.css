@@ -1,0 +1,80 @@
+h1{
+    color: blueviolet;
+    text-align: center;
+    text-decoration: underline red;
+    
+}
+.bgimage,h1{
+    position: relative;
+    position: sticky;
+}
+.gig1{
+   background-color: rgb(255, 255, 255);
+   position: absolute;
+   top: 29rem;
+   right: 75rem;
+   color: rgb(0, 0, 0);
+   padding: 40px;
+   margin: -49px;
+
+}
+button:hover{
+    background-color: rgb(252, 150, 17);
+    color: rgb(255, 0, 0);
+    border-radius: 6px;
+    
+}
+.home{
+    background-color: rgb(255, 255, 255);
+    color: black;
+    position: absolute;
+    top: 49rem;
+    width: 26rem;
+    left: 5px;
+    text-align: center;
+    font-size: 25px;
+}
+.user{
+    background-color: rgb(255, 255, 255);
+    color: black;
+    position: absolute;
+    top: 49rem;
+    width: 26rem;
+    text-align: center;
+    right: 61rem;
+    font-size: 25px;
+
+    
+}
+.download{
+    background-color: rgb(255, 255, 255);
+    color: black;
+    position: absolute;
+    top: 49rem;
+    width: 26rem;
+    right: 31rem;
+    text-align: center;
+    font-size: 25px;
+
+}
+.Facebook{
+    background-color: rgb(255, 255, 255);
+    color: black;
+    position: absolute;
+    top: 49rem;
+    width: 26rem;
+    right: 0px;
+    text-align: center;
+    font-size: 25px;
+}
+#w:hover{
+    border-radius: 4px ;
+    color: black;
+    background-color: blue;
+}
+
+#w:hover{
+    border-radius: 4px;
+    color: rgb(255, 0, 0);
+    background-color: blue;
+}

@@ -1,0 +1,47 @@
+
+
+#q{
+    display: flex;
+    column-gap: 26rem;
+    background-color: rgb(212, 212, 212);
+    height: 62px;
+}
+#w{
+    color: rgb(0, 115, 255);
+}
+#e{
+    display: flex;
+    column-gap: 25rem;
+
+}
+#b{
+    border: 1px solid black;
+    border-radius: 5px;
+}
+
+#a:hover{
+    background-color: orange;
+    color: rgb(11, 215, 215);
+    border-radius: 5px;
+}
+
+#f:hover{
+    background-color: red;
+    color: black;
+    border-radius: 5px;
+    
+}
+#g{
+    display: flex;
+    column-gap: 6px;
+}
+.t{
+    border: 1px solid rgb(0, 0, 0);
+    width: 10rem;
+    border-radius: 9px;
+    background-color: rgb(97, 244, 244);
+
+}
+span{
+    text-decoration: 3px solid blueviolet underline;
+}
